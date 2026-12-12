@@ -141,17 +141,10 @@
       "y": 0.397252679
     },
     "2": {
-      "owner": "Kelten",
-      "ownerType": 1,
-      "ownerTypeName": "stranger",
-      "residents": [
-        {
-          "name": "Kelten",
-          "online": false,
-          "type": 0,
-          "typeName": "resident"
-        }
-      ],
+      "owner": null,
+      "ownerType": 0,
+      "ownerTypeName": "none",
+      "residents": [],
       "x": 0.513234138,
       "y": 0.614809155
     },
@@ -209,10 +202,17 @@
       "y": 0.396101415
     },
     "24": {
-      "owner": null,
-      "ownerType": 0,
-      "ownerTypeName": "none",
-      "residents": [],
+      "owner": "Divineovic-Ravencrest",
+      "ownerType": 1,
+      "ownerTypeName": "stranger",
+      "residents": [
+        {
+          "name": "Divineovic",
+          "online": false,
+          "type": 0,
+          "typeName": "resident"
+        }
+      ],
       "x": 0.328163087,
       "y": 0.257813275
     },
@@ -264,17 +264,10 @@
       "y": 0.343004823
     },
     "3": {
-      "owner": "Margraive-Quel'Thalas",
-      "ownerType": 1,
-      "ownerTypeName": "stranger",
-      "residents": [
-        {
-          "name": "Margraive",
-          "online": false,
-          "type": 0,
-          "typeName": "resident"
-        }
-      ],
+      "owner": null,
+      "ownerType": 0,
+      "ownerTypeName": "none",
+      "residents": [],
       "x": 0.635373175,
       "y": 0.437840819
     },
@@ -618,6 +611,6 @@
       "y": 0.344542503
     }
   },
-  "updated": "2026-10-08T15:35:27Z",
+  "updated": "2026-12-12T19:52:10Z",
   "version": 1
 }
