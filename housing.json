@@ -303,10 +303,17 @@
       "y": 0.442610145
     },
     "33": {
-      "owner": null,
-      "ownerType": 0,
-      "ownerTypeName": "none",
-      "residents": [],
+      "owner": "Vilwyn-Silvermoon",
+      "ownerType": 1,
+      "ownerTypeName": "stranger",
+      "residents": [
+        {
+          "name": "Vilwyn",
+          "online": false,
+          "type": 0,
+          "typeName": "resident"
+        }
+      ],
       "x": 0.557806969,
       "y": 0.62654829
     },
@@ -611,6 +618,6 @@
       "y": 0.344542503
     }
   },
-  "updated": "2026-12-12T19:52:10Z",
+  "updated": "2026-12-23T14:20:35Z",
   "version": 1
 }
